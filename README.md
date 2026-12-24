@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Salmaan 👋
 
-<!--
-**salmaan-progs/salmaan-progs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science & Systems student at **UW Tacoma** (expected June 2028), focused on backend, cloud and network infrastructure.
 
-Here are some ideas to get you started:
+### What I'm working on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+☕ Java backend projects (Spring Boot, PostgreSQL, Docker)<br>
+🌐 Studying for the Cisco CCNA<br>
+🧩 Data structures and algorithms practice
+
+### Tech
+
+Java · Git · Linux · Networking (TCP/IP, VLANs, routing) · *learning:* Python, AWS, Docker
+
+### Projects
+
+*Coming soon. Each project will have a README with architecture and results.*
+
+📫 [LinkedIn](https://www.linkedin.com/in/salmaan-undefined-656074434/)
